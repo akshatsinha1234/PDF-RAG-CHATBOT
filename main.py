@@ -9,7 +9,7 @@ from langchain_core.messages import AIMessage , HumanMessage , SystemMessage
 from langchain_classic.retrievers import EnsembleRetriever , BM25Retriever
 
 
-loader = PyPDFLoader('(claude) LangChain_Prompts_Detailed_Code_Notes.pdf')
+loader = PyPDFLoader('pdfname')
 docs = loader.load()
 
 
